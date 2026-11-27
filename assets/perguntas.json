@@ -1,0 +1,1562 @@
+[
+  {
+    "categoria": "banco",
+    "nivel": "facil",
+    "historia": "Você chega ao Portão dos Registros. O guardião exige que você busque TODOS os heróis da tabela herois.",
+    "pergunta": "Qual comando SQL traz todas as linhas da tabela?",
+    "opcoes": [
+      "SELECT * FROM herois;",
+      "GET * FROM herois;",
+      "SHOW herois;"
+    ],
+    "resposta": 0,
+    "explicacao": "SELECT * FROM tabela; retorna todas as colunas e linhas."
+  },
+  {
+    "categoria": "banco",
+    "nivel": "facil",
+    "historia": "O chefe da vila pergunta: quantos heróis existem na tabela?",
+    "pergunta": "Qual função SQL conta linhas?",
+    "opcoes": [
+      "TOTAL()",
+      "COUNT()",
+      "SUM()"
+    ],
+    "resposta": 1,
+    "explicacao": "COUNT(*) retorna o número de linhas. SUM() soma valores."
+  },
+  {
+    "categoria": "banco",
+    "nivel": "facil",
+    "historia": "O mago precisa da coluna que identifica cada herói de forma única.",
+    "pergunta": "Como se chama essa coluna única?",
+    "opcoes": [
+      "Chave estrangeira",
+      "Índice duplicado",
+      "Chave primária"
+    ],
+    "resposta": 2,
+    "explicacao": "A chave primária (PRIMARY KEY) identifica cada linha de forma única."
+  },
+  {
+    "categoria": "banco",
+    "nivel": "facil",
+    "historia": "Um novo herói chegou à guilda e precisa ser registrado.",
+    "pergunta": "Qual comando adiciona uma nova linha em uma tabela?",
+    "opcoes": [
+      "PUT INTO",
+      "INSERT INTO",
+      "ADD ROW"
+    ],
+    "resposta": 1,
+    "explicacao": "INSERT INTO tabela (...) VALUES (...); adiciona um novo registro."
+  },
+  {
+    "categoria": "banco",
+    "nivel": "facil",
+    "historia": "Um herói desertou e seu registro deve ser apagado.",
+    "pergunta": "Qual comando remove linhas de uma tabela?",
+    "opcoes": [
+      "REMOVE FROM",
+      "DELETE FROM",
+      "CUT FROM"
+    ],
+    "resposta": 1,
+    "explicacao": "DELETE FROM tabela WHERE ...; remove os registros que atendem à condição."
+  },
+  {
+    "categoria": "banco",
+    "nivel": "facil",
+    "historia": "O herói subiu de nível e o registro precisa mudar.",
+    "pergunta": "Qual comando altera dados já existentes?",
+    "opcoes": [
+      "MODIFY",
+      "CHANGE",
+      "UPDATE"
+    ],
+    "resposta": 2,
+    "explicacao": "UPDATE tabela SET coluna = valor WHERE ...; altera registros existentes."
+  },
+  {
+    "categoria": "banco",
+    "nivel": "facil",
+    "historia": "O arquiteto vai construir uma nova tabela de itens.",
+    "pergunta": "Qual comando cria uma tabela?",
+    "opcoes": [
+      "NEW TABLE",
+      "MAKE TABLE",
+      "CREATE TABLE"
+    ],
+    "resposta": 2,
+    "explicacao": "CREATE TABLE define uma nova tabela e suas colunas."
+  },
+  {
+    "categoria": "banco",
+    "nivel": "facil",
+    "historia": "Os escribas falam uma língua padrão para conversar com bancos relacionais.",
+    "pergunta": "Qual é essa linguagem?",
+    "opcoes": [
+      "SQL",
+      "CSS",
+      "HTML"
+    ],
+    "resposta": 0,
+    "explicacao": "SQL (Structured Query Language) é a linguagem padrão dos bancos relacionais."
+  },
+  {
+    "categoria": "banco",
+    "nivel": "facil",
+    "historia": "A lista de heróis está bagunçada e o rei quer tudo em ordem alfabética.",
+    "pergunta": "Qual cláusula ordena os resultados?",
+    "opcoes": [
+      "SORT BY",
+      "ORDER BY",
+      "GROUP BY"
+    ],
+    "resposta": 1,
+    "explicacao": "ORDER BY coluna ordena o resultado (ASC crescente, DESC decrescente)."
+  },
+  {
+    "categoria": "banco",
+    "nivel": "facil",
+    "historia": "O rei quer ver só os nomes dos heróis, nada mais.",
+    "pergunta": "Qual consulta traz apenas a coluna nome?",
+    "opcoes": [
+      "SELECT nome FROM herois;",
+      "SELECT herois FROM nome;",
+      "GET nome FROM herois;"
+    ],
+    "resposta": 0,
+    "explicacao": "Depois do SELECT vão as colunas; depois do FROM, a tabela."
+  },
+  {
+    "categoria": "banco",
+    "nivel": "facil",
+    "historia": "O bibliotecário explica que os dados ficam organizados em uma estrutura de linhas e colunas.",
+    "pergunta": "Como se chama essa estrutura?",
+    "opcoes": [
+      "Tabela",
+      "Função",
+      "Variável"
+    ],
+    "resposta": 0,
+    "explicacao": "Em bancos relacionais, os dados ficam em tabelas formadas por linhas e colunas."
+  },
+  {
+    "categoria": "banco",
+    "nivel": "facil",
+    "historia": "Cada herói cadastrado ocupa uma linha da tabela.",
+    "pergunta": "Como também se chama uma linha da tabela?",
+    "opcoes": [
+      "Registro",
+      "Coluna",
+      "Esquema"
+    ],
+    "resposta": 0,
+    "explicacao": "Uma linha é um registro (ou tupla); uma coluna é um atributo."
+  },
+  {
+    "categoria": "banco",
+    "nivel": "facil",
+    "historia": "A tabela herois tem as colunas nome, classe e nivel.",
+    "pergunta": "O que cada coluna representa?",
+    "opcoes": [
+      "Um atributo (campo) dos dados",
+      "Um banco de dados inteiro",
+      "Uma linha da tabela"
+    ],
+    "resposta": 0,
+    "explicacao": "Cada coluna guarda um tipo de informação (atributo), como nome ou nivel."
+  },
+  {
+    "categoria": "banco",
+    "nivel": "facil",
+    "historia": "A tabela de monstros foi extinta e deve sumir com toda a sua estrutura.",
+    "pergunta": "Qual comando apaga a tabela inteira?",
+    "opcoes": [
+      "REMOVE TABLE",
+      "DROP TABLE",
+      "DELETE TABLE"
+    ],
+    "resposta": 1,
+    "explicacao": "DROP TABLE remove a tabela e sua estrutura. DELETE FROM remove só as linhas."
+  },
+  {
+    "categoria": "banco",
+    "nivel": "facil",
+    "historia": "O tesoureiro quer a média de ouro dos heróis.",
+    "pergunta": "Qual função calcula a média?",
+    "opcoes": [
+      "MEAN()",
+      "AVG()",
+      "MEDIA()"
+    ],
+    "resposta": 1,
+    "explicacao": "AVG(coluna) calcula a média aritmética."
+  },
+  {
+    "categoria": "banco",
+    "nivel": "facil",
+    "historia": "O rei quer saber qual é o maior nível entre os heróis.",
+    "pergunta": "Qual função retorna o maior valor?",
+    "opcoes": [
+      "TOP()",
+      "MAX()",
+      "HIGH()"
+    ],
+    "resposta": 1,
+    "explicacao": "MAX(coluna) retorna o maior valor; MIN(coluna) retorna o menor."
+  },
+  {
+    "categoria": "banco",
+    "nivel": "facil",
+    "historia": "Um herói ainda não escolheu guilda, então o campo está vazio.",
+    "pergunta": "Como o SQL representa a ausência de valor?",
+    "opcoes": [
+      "NULL",
+      "\"\"",
+      "0"
+    ],
+    "resposta": 0,
+    "explicacao": "NULL significa valor desconhecido ou ausente — não é zero nem texto vazio."
+  },
+  {
+    "categoria": "banco",
+    "nivel": "facil",
+    "historia": "Vários heróis são da classe mago, mas o rei quer cada classe listada uma única vez.",
+    "pergunta": "Qual palavra elimina repetições no resultado?",
+    "opcoes": [
+      "ONLY",
+      "DISTINCT",
+      "UNIQUE ROWS"
+    ],
+    "resposta": 1,
+    "explicacao": "SELECT DISTINCT classe FROM herois; remove linhas repetidas do resultado."
+  },
+  {
+    "categoria": "banco",
+    "nivel": "facil",
+    "historia": "Você quer os heróis cuja classe seja exatamente mago.",
+    "pergunta": "Qual operador compara igualdade no SQL?",
+    "opcoes": [
+      "=",
+      "===",
+      "=="
+    ],
+    "resposta": 0,
+    "explicacao": "Em SQL a igualdade é um único sinal: WHERE classe = 'mago'."
+  },
+  {
+    "categoria": "banco",
+    "nivel": "facil",
+    "historia": "O sistema que armazena e gerencia os bancos é chamado de SGBD.",
+    "pergunta": "O que significa SGBD?",
+    "opcoes": [
+      "Seletor Global de Banco Digital",
+      "Sistema Geral de Bytes e Dados",
+      "Sistema Gerenciador de Banco de Dados"
+    ],
+    "resposta": 2,
+    "explicacao": "SGBD = Sistema Gerenciador de Banco de Dados (ex.: MySQL, PostgreSQL)."
+  },
+  {
+    "categoria": "banco",
+    "nivel": "medio",
+    "historia": "Dentro da cripta, só heróis com nível maior que 10 podem passar.",
+    "pergunta": "Qual cláusula filtra as linhas?",
+    "opcoes": [
+      "WHERE",
+      "GROUP BY",
+      "ORDER BY"
+    ],
+    "resposta": 0,
+    "explicacao": "WHERE filtra linhas: SELECT * FROM herois WHERE nivel > 10;"
+  },
+  {
+    "categoria": "banco",
+    "nivel": "medio",
+    "historia": "A tabela itens tem uma coluna heroi_id que aponta para a tabela herois. Você quer listar cada item com o nome do dono.",
+    "pergunta": "Qual comando junta as duas tabelas?",
+    "opcoes": [
+      "UNION ALL",
+      "JOIN",
+      "MERGE"
+    ],
+    "resposta": 1,
+    "explicacao": "JOIN combina linhas de tabelas relacionadas por uma chave."
+  },
+  {
+    "categoria": "banco",
+    "nivel": "medio",
+    "historia": "O rei procura todos os heróis cujo nome começa com a letra A.",
+    "pergunta": "Qual condição usa um padrão de texto?",
+    "opcoes": [
+      "WHERE nome STARTS 'A'",
+      "WHERE nome = 'A*'",
+      "WHERE nome LIKE 'A%'"
+    ],
+    "resposta": 2,
+    "explicacao": "LIKE com % funciona como curinga: 'A%' casa com qualquer texto que comece com A."
+  },
+  {
+    "categoria": "banco",
+    "nivel": "medio",
+    "historia": "Só heróis de nível 5 a 10 podem entrar na arena.",
+    "pergunta": "Qual condição filtra um intervalo?",
+    "opcoes": [
+      "WHERE nivel RANGE 5-10",
+      "WHERE nivel BETWEEN 5 AND 10",
+      "WHERE nivel IN 5 TO 10"
+    ],
+    "resposta": 1,
+    "explicacao": "BETWEEN a AND b inclui os dois extremos."
+  },
+  {
+    "categoria": "banco",
+    "nivel": "medio",
+    "historia": "O recrutador quer magos e arqueiros.",
+    "pergunta": "Qual condição aceita vários valores possíveis?",
+    "opcoes": [
+      "WHERE classe = 'mago', 'arqueiro'",
+      "WHERE classe IN ('mago', 'arqueiro')",
+      "WHERE classe HAS ('mago', 'arqueiro')"
+    ],
+    "resposta": 1,
+    "explicacao": "IN (...) testa se o valor está em uma lista."
+  },
+  {
+    "categoria": "banco",
+    "nivel": "medio",
+    "historia": "O rei só quer ver os 3 primeiros heróis da lista.",
+    "pergunta": "Qual cláusula limita a quantidade de linhas (padrão comum em MySQL/PostgreSQL)?",
+    "opcoes": [
+      "FIRST 3",
+      "ONLY 3",
+      "LIMIT 3"
+    ],
+    "resposta": 2,
+    "explicacao": "LIMIT n restringe o número de linhas retornadas."
+  },
+  {
+    "categoria": "banco",
+    "nivel": "medio",
+    "historia": "O ranking deve mostrar o herói de maior nível primeiro.",
+    "pergunta": "Como ordenar do maior para o menor?",
+    "opcoes": [
+      "ORDER BY nivel ASC",
+      "ORDER BY nivel DESC",
+      "ORDER BY nivel DOWN"
+    ],
+    "resposta": 1,
+    "explicacao": "DESC = decrescente; ASC = crescente (padrão)."
+  },
+  {
+    "categoria": "banco",
+    "nivel": "medio",
+    "historia": "Na tabela itens, a coluna heroi_id aponta para a chave primária da tabela herois.",
+    "pergunta": "Como se chama essa coluna?",
+    "opcoes": [
+      "Chave estrangeira",
+      "Chave primária",
+      "Chave composta"
+    ],
+    "resposta": 0,
+    "explicacao": "A chave estrangeira (FOREIGN KEY) referencia a chave primária de outra tabela."
+  },
+  {
+    "categoria": "banco",
+    "nivel": "medio",
+    "historia": "O arquivista percebeu que o nome da guilda está repetido em milhares de linhas.",
+    "pergunta": "Qual técnica reduz esse tipo de redundância?",
+    "opcoes": [
+      "Compilação",
+      "Fragmentação de disco",
+      "Normalização"
+    ],
+    "resposta": 2,
+    "explicacao": "Normalização organiza os dados em tabelas menores para evitar repetição."
+  },
+  {
+    "categoria": "banco",
+    "nivel": "medio",
+    "historia": "Você quer magos com nível acima de 5.",
+    "pergunta": "Qual operador exige que as duas condições sejam verdadeiras?",
+    "opcoes": [
+      "NOT",
+      "OR",
+      "AND"
+    ],
+    "resposta": 2,
+    "explicacao": "AND só é verdadeiro quando as duas condições são verdadeiras."
+  },
+  {
+    "categoria": "banco",
+    "nivel": "medio",
+    "historia": "O oráculo quer juntar os nomes de duas listas em um só resultado, sem repetir nomes.",
+    "pergunta": "Qual operador faz isso?",
+    "opcoes": [
+      "JOIN",
+      "SPLIT",
+      "UNION"
+    ],
+    "resposta": 2,
+    "explicacao": "UNION combina os resultados de duas consultas e remove duplicatas (UNION ALL mantém)."
+  },
+  {
+    "categoria": "banco",
+    "nivel": "medio",
+    "historia": "O tesoureiro quer o total de ouro de todos os heróis.",
+    "pergunta": "Qual função soma os valores de uma coluna?",
+    "opcoes": [
+      "TOTAL(ouro)",
+      "SUM(ouro)",
+      "ADD(ouro)"
+    ],
+    "resposta": 1,
+    "explicacao": "SUM(coluna) soma todos os valores da coluna."
+  },
+  {
+    "categoria": "banco",
+    "nivel": "medio",
+    "historia": "A guilda decidiu registrar também o título de cada herói.",
+    "pergunta": "Qual comando adiciona uma coluna a uma tabela existente?",
+    "opcoes": [
+      "ALTER TABLE",
+      "MODIFY ROWS",
+      "UPDATE TABLE"
+    ],
+    "resposta": 0,
+    "explicacao": "ALTER TABLE herois ADD COLUMN titulo ...; altera a estrutura da tabela."
+  },
+  {
+    "categoria": "banco",
+    "nivel": "medio",
+    "historia": "Você quer que a coluna COUNT(*) apareça no resultado com o nome total.",
+    "pergunta": "Qual palavra cria um apelido (alias)?",
+    "opcoes": [
+      "LIKE",
+      "AS",
+      "NAMED"
+    ],
+    "resposta": 1,
+    "explicacao": "SELECT COUNT(*) AS total FROM herois; renomeia a coluna só no resultado."
+  },
+  {
+    "categoria": "banco",
+    "nivel": "medio",
+    "historia": "Alguns heróis não têm guilda (valor NULL) e você quer encontrá-los.",
+    "pergunta": "Qual condição está correta?",
+    "opcoes": [
+      "WHERE guilda IS NULL",
+      "WHERE guilda = NULL",
+      "WHERE guilda == NULL"
+    ],
+    "resposta": 0,
+    "explicacao": "NULL não se compara com =; use IS NULL ou IS NOT NULL."
+  },
+  {
+    "categoria": "banco",
+    "nivel": "medio",
+    "historia": "Cada herói pode ter vários itens, mas cada item pertence a um único herói.",
+    "pergunta": "Que tipo de relacionamento é esse?",
+    "opcoes": [
+      "Um para muitos (1:N)",
+      "Um para um (1:1)",
+      "Muitos para muitos (N:N)"
+    ],
+    "resposta": 0,
+    "explicacao": "Um herói para muitos itens = relacionamento 1:N."
+  },
+  {
+    "categoria": "banco",
+    "nivel": "medio",
+    "historia": "O bibliotecário cria um índice na coluna nome para achar heróis mais rápido.",
+    "pergunta": "Para que serve um índice?",
+    "opcoes": [
+      "Apagar duplicatas",
+      "Acelerar buscas",
+      "Criptografar dados"
+    ],
+    "resposta": 1,
+    "explicacao": "Índices aceleram consultas, em troca de espaço e escrita mais lenta."
+  },
+  {
+    "categoria": "banco",
+    "nivel": "medio",
+    "historia": "Um aprendiz distraído executou: DELETE FROM herois;",
+    "pergunta": "O que acontece?",
+    "opcoes": [
+      "Só o primeiro registro é apagado",
+      "Nada, falta o WHERE",
+      "Todas as linhas da tabela são apagadas"
+    ],
+    "resposta": 2,
+    "explicacao": "Sem WHERE, o DELETE atinge todas as linhas. Sempre confira a condição."
+  },
+  {
+    "categoria": "banco",
+    "nivel": "medio",
+    "historia": "Outro aprendiz executou: UPDATE herois SET nivel = 1;",
+    "pergunta": "O que acontece?",
+    "opcoes": [
+      "Todos os heróis passam a ter nível 1",
+      "Só o herói de nível mais baixo muda",
+      "O comando dá erro"
+    ],
+    "resposta": 0,
+    "explicacao": "Sem WHERE, o UPDATE altera todas as linhas da tabela."
+  },
+  {
+    "categoria": "banco",
+    "nivel": "medio",
+    "historia": "O arquivista pergunta quantas chaves primárias uma tabela pode ter.",
+    "pergunta": "Qual a resposta correta?",
+    "opcoes": [
+      "Apenas uma (simples ou composta)",
+      "Nenhuma",
+      "Quantas quiser"
+    ],
+    "resposta": 0,
+    "explicacao": "Cada tabela tem uma única PK, que pode ser formada por mais de uma coluna."
+  },
+  {
+    "categoria": "banco",
+    "nivel": "dificil",
+    "historia": "O oráculo quer saber quantos heróis existem em cada classe.",
+    "pergunta": "Qual consulta responde isso?",
+    "opcoes": [
+      "SELECT classe, COUNT(*) FROM herois GROUP BY classe;",
+      "SELECT COUNT(classe) FROM herois WHERE classe;",
+      "SELECT classe, COUNT(*) FROM herois ORDER BY classe;"
+    ],
+    "resposta": 0,
+    "explicacao": "GROUP BY agrupa as linhas por classe e COUNT(*) conta cada grupo."
+  },
+  {
+    "categoria": "banco",
+    "nivel": "dificil",
+    "historia": "Você quer listar TODOS os heróis, mesmo os que não têm nenhum item na tabela itens.",
+    "pergunta": "Qual JOIN faz isso (herois à esquerda)?",
+    "opcoes": [
+      "LEFT JOIN",
+      "INNER JOIN",
+      "CROSS JOIN"
+    ],
+    "resposta": 0,
+    "explicacao": "LEFT JOIN mantém todas as linhas da tabela da esquerda, mesmo sem correspondência. INNER JOIN só traz quem tem par."
+  },
+  {
+    "categoria": "banco",
+    "nivel": "dificil",
+    "historia": "O tesoureiro escreveu:\n\nSELECT nome FROM herois\nWHERE ouro > (SELECT AVG(ouro) FROM herois);",
+    "pergunta": "O que essa consulta retorna?",
+    "opcoes": [
+      "Heróis com ouro acima da média",
+      "O herói mais rico",
+      "A média de ouro de cada herói"
+    ],
+    "resposta": 0,
+    "explicacao": "A subconsulta calcula a média; a consulta externa traz quem tem ouro maior que ela."
+  },
+  {
+    "categoria": "banco",
+    "nivel": "dificil",
+    "historia": "O escriba garante que uma transferência de ouro acontece por completo ou não acontece.",
+    "pergunta": "Qual propriedade do ACID garante o \"tudo ou nada\"?",
+    "opcoes": [
+      "Atomicidade",
+      "Durabilidade",
+      "Isolamento"
+    ],
+    "resposta": 0,
+    "explicacao": "Atomicidade: a transação é indivisível — ou todas as operações valem, ou nenhuma."
+  },
+  {
+    "categoria": "banco",
+    "nivel": "dificil",
+    "historia": "Uma transação deu errado no meio do caminho e precisa ser desfeita.",
+    "pergunta": "Qual comando desfaz as alterações da transação?",
+    "opcoes": [
+      "SAVEPOINT",
+      "COMMIT",
+      "ROLLBACK"
+    ],
+    "resposta": 2,
+    "explicacao": "ROLLBACK desfaz a transação; COMMIT a confirma."
+  },
+  {
+    "categoria": "banco",
+    "nivel": "dificil",
+    "historia": "Vários heróis podem entrar em várias guildas, e cada guilda tem vários heróis.",
+    "pergunta": "Como modelar esse relacionamento N:N?",
+    "opcoes": [
+      "Com uma tabela intermediária ligando as duas",
+      "Duplicando a tabela de heróis",
+      "Colocando a lista de guildas em uma coluna"
+    ],
+    "resposta": 0,
+    "explicacao": "Relacionamentos N:N usam uma tabela associativa com as chaves das duas tabelas."
+  },
+  {
+    "categoria": "banco",
+    "nivel": "dificil",
+    "historia": "Um aprendiz guardou \"espada,escudo,arco\" em uma única célula da coluna itens.",
+    "pergunta": "Qual regra de normalização ele quebrou?",
+    "opcoes": [
+      "Primeira forma normal (valores atômicos)",
+      "Terceira forma normal",
+      "Segunda forma normal"
+    ],
+    "resposta": 0,
+    "explicacao": "A 1FN exige um único valor atômico por célula, sem listas."
+  },
+  {
+    "categoria": "banco",
+    "nivel": "dificil",
+    "historia": "A tabela herois tem 3 linhas. Na tabela itens há 2 itens do herói A, 1 item do herói B e nenhum do herói C.",
+    "pergunta": "Quantas linhas retorna herois INNER JOIN itens?",
+    "opcoes": [
+      "3",
+      "4",
+      "2"
+    ],
+    "resposta": 0,
+    "explicacao": "INNER JOIN traz só os pares com correspondência: 2 + 1 = 3 linhas."
+  },
+  {
+    "categoria": "banco",
+    "nivel": "dificil",
+    "historia": "Mesmas tabelas: 2 itens do herói A, 1 do herói B e nenhum do herói C.",
+    "pergunta": "Quantas linhas retorna herois LEFT JOIN itens?",
+    "opcoes": [
+      "4",
+      "5",
+      "3"
+    ],
+    "resposta": 0,
+    "explicacao": "LEFT JOIN traz as 3 linhas do INNER JOIN mais 1 linha do herói C (com NULL): 4."
+  },
+  {
+    "categoria": "banco",
+    "nivel": "dificil",
+    "historia": "A tabela herois tem 5 linhas, e a coluna guilda está NULL em 2 delas.",
+    "pergunta": "O que retorna SELECT COUNT(guilda) FROM herois;?",
+    "opcoes": [
+      "5",
+      "2",
+      "3"
+    ],
+    "resposta": 2,
+    "explicacao": "COUNT(coluna) ignora valores NULL: 5 - 2 = 3. COUNT(*) contaria as 5 linhas."
+  },
+  {
+    "categoria": "banco",
+    "nivel": "dificil",
+    "historia": "O rei quer as classes que têm mais de 5 heróis.",
+    "pergunta": "Qual consulta é válida?",
+    "opcoes": [
+      "SELECT classe FROM herois GROUP BY classe WHERE COUNT(*) > 5;",
+      "SELECT classe FROM herois GROUP BY classe HAVING COUNT(*) > 5;",
+      "SELECT classe FROM herois WHERE COUNT(*) > 5 GROUP BY classe;"
+    ],
+    "resposta": 1,
+    "explicacao": "Funções de agregação só podem ser filtradas depois do agrupamento, com HAVING."
+  },
+  {
+    "categoria": "banco",
+    "nivel": "dificil",
+    "historia": "Os índices deixam as buscas rápidas, mas o bibliotecário avisa que eles têm um custo.",
+    "pergunta": "Qual é uma desvantagem dos índices?",
+    "opcoes": [
+      "Ocupam espaço e deixam INSERT/UPDATE mais lentos",
+      "Apagam os dados antigos",
+      "Impedem o uso de JOIN"
+    ],
+    "resposta": 0,
+    "explicacao": "Cada escrita precisa atualizar os índices, e eles ocupam espaço extra."
+  },
+  {
+    "categoria": "banco",
+    "nivel": "dificil",
+    "historia": "O mago quer guardar uma consulta complexa com nome próprio, para reusar como se fosse uma tabela.",
+    "pergunta": "O que ele deve criar?",
+    "opcoes": [
+      "Um índice",
+      "Uma view",
+      "Uma chave estrangeira"
+    ],
+    "resposta": 1,
+    "explicacao": "Uma VIEW é uma consulta salva que se comporta como uma tabela virtual."
+  },
+  {
+    "categoria": "banco",
+    "nivel": "dificil",
+    "historia": "Na tabela matriculas, nenhum aluno_id sozinho é único, nem curso_id; mas a combinação dos dois é.",
+    "pergunta": "Como se chama essa chave?",
+    "opcoes": [
+      "Chave composta",
+      "Chave estrangeira simples",
+      "Chave nula"
+    ],
+    "resposta": 0,
+    "explicacao": "Chave composta é uma chave primária formada por mais de uma coluna."
+  },
+  {
+    "categoria": "banco",
+    "nivel": "dificil",
+    "historia": "O alquimista guarda dados no Redis, um banco NoSQL.",
+    "pergunta": "Qual é o modelo de dados típico do Redis?",
+    "opcoes": [
+      "Relacional com tabelas",
+      "Chave/valor",
+      "Orientado a grafos"
+    ],
+    "resposta": 1,
+    "explicacao": "O Redis armazena pares chave/valor: você busca o valor pela chave."
+  },
+  {
+    "categoria": "banco",
+    "nivel": "dificil",
+    "historia": "Para deixar relatórios mais rápidos, a guilda repete o nome do herói em várias tabelas.",
+    "pergunta": "Como se chama essa prática, que troca redundância por velocidade de leitura?",
+    "opcoes": [
+      "Particionamento",
+      "Normalização",
+      "Desnormalização"
+    ],
+    "resposta": 2,
+    "explicacao": "Desnormalizar duplica dados de propósito para evitar JOINs custosos."
+  },
+  {
+    "categoria": "banco",
+    "nivel": "dificil",
+    "historia": "Um vilão digitou texto malicioso no campo de login e conseguiu ver dados secretos.",
+    "pergunta": "Qual a defesa recomendada contra SQL injection?",
+    "opcoes": [
+      "Esconder o nome das tabelas",
+      "Concatenar o texto direto na consulta",
+      "Consultas parametrizadas (prepared statements)"
+    ],
+    "resposta": 2,
+    "explicacao": "Parametrizar separa o código SQL dos dados do usuário, impedindo a injeção."
+  },
+  {
+    "categoria": "banco",
+    "nivel": "dificil",
+    "historia": "O escriba lembra que o SQL não executa a consulta na ordem em que ela é escrita.",
+    "pergunta": "Qual cláusula é processada logicamente primeiro?",
+    "opcoes": [
+      "FROM",
+      "ORDER BY",
+      "SELECT"
+    ],
+    "resposta": 0,
+    "explicacao": "Ordem lógica: FROM → WHERE → GROUP BY → HAVING → SELECT → ORDER BY."
+  },
+  {
+    "categoria": "banco",
+    "nivel": "dificil",
+    "historia": "A tabela itens tem uma chave estrangeira para herois com ON DELETE CASCADE.",
+    "pergunta": "O que acontece ao apagar um herói?",
+    "opcoes": [
+      "O apagamento é bloqueado",
+      "Os itens ficam com heroi_id aleatório",
+      "Os itens dele também são apagados"
+    ],
+    "resposta": 2,
+    "explicacao": "CASCADE propaga a exclusão para as linhas que dependem do registro apagado."
+  },
+  {
+    "categoria": "banco",
+    "nivel": "dificil",
+    "historia": "Houve uma queda de energia logo após um COMMIT.",
+    "pergunta": "Qual propriedade do ACID garante que os dados confirmados não se percam?",
+    "opcoes": [
+      "Atomicidade",
+      "Consistência",
+      "Durabilidade"
+    ],
+    "resposta": 2,
+    "explicacao": "Durabilidade: depois do COMMIT, os dados sobrevivem a falhas."
+  },
+  {
+    "categoria": "logica",
+    "nivel": "facil",
+    "historia": "Uma porta só abre se você tiver a chave E a tocha.\n\ntemChave = true; temTocha = false;",
+    "pergunta": "Qual o resultado de (temChave && temTocha)?",
+    "opcoes": [
+      "true",
+      "false",
+      "null"
+    ],
+    "resposta": 1,
+    "explicacao": "&& (AND) só é true se os dois lados forem true."
+  },
+  {
+    "categoria": "logica",
+    "nivel": "facil",
+    "historia": "Um portão abre se a senha estiver certa OU se você tiver a chave mestra.\n\nsenhaCorreta = false; chaveMestra = true;",
+    "pergunta": "Qual o resultado de (senhaCorreta || chaveMestra)?",
+    "opcoes": [
+      "null",
+      "false",
+      "true"
+    ],
+    "resposta": 2,
+    "explicacao": "|| (OR) é true se pelo menos um dos lados for true."
+  },
+  {
+    "categoria": "logica",
+    "nivel": "facil",
+    "historia": "Você guarda suas poções em uma variável e encontra mais duas no caminho.\n\nint pocoes = 3;\npocoes = pocoes + 2;",
+    "pergunta": "Qual o valor de pocoes no final?",
+    "opcoes": [
+      "3",
+      "2",
+      "5"
+    ],
+    "resposta": 2,
+    "explicacao": "A variável começa com 3 e recebe 3 + 2, ou seja, 5."
+  },
+  {
+    "categoria": "logica",
+    "nivel": "facil",
+    "historia": "Uma armadilha inverte o valor do interruptor:\n\nbool aberto = true;",
+    "pergunta": "Qual o valor de !aberto?",
+    "opcoes": [
+      "true",
+      "false",
+      "null"
+    ],
+    "resposta": 1,
+    "explicacao": "! (NOT) inverte um valor booleano: !true é false."
+  },
+  {
+    "categoria": "logica",
+    "nivel": "facil",
+    "historia": "O ferreiro precisa guardar a idade do herói: 25.",
+    "pergunta": "Qual tipo de dado é o mais adequado?",
+    "opcoes": [
+      "String",
+      "bool",
+      "int"
+    ],
+    "resposta": 2,
+    "explicacao": "int guarda números inteiros."
+  },
+  {
+    "categoria": "logica",
+    "nivel": "facil",
+    "historia": "O herói tem um nome, como \"Aria\".",
+    "pergunta": "Qual tipo de dado guarda texto?",
+    "opcoes": [
+      "int",
+      "String",
+      "bool"
+    ],
+    "resposta": 1,
+    "explicacao": "String guarda sequências de caracteres (texto)."
+  },
+  {
+    "categoria": "logica",
+    "nivel": "facil",
+    "historia": "A porta só tem dois estados: aberta ou fechada.",
+    "pergunta": "Qual tipo representa apenas true ou false?",
+    "opcoes": [
+      "double",
+      "int",
+      "bool"
+    ],
+    "resposta": 2,
+    "explicacao": "bool (booleano) guarda apenas verdadeiro ou falso."
+  },
+  {
+    "categoria": "logica",
+    "nivel": "facil",
+    "historia": "O sábio pergunta o que sobra ao dividir 7 por 2.",
+    "pergunta": "Qual o resultado de 7 % 2?",
+    "opcoes": [
+      "3",
+      "1",
+      "0"
+    ],
+    "resposta": 1,
+    "explicacao": "% é o resto da divisão: 7 dividido por 2 dá 3 e sobra 1."
+  },
+  {
+    "categoria": "logica",
+    "nivel": "facil",
+    "historia": "O ferreiro calcula o dano:\n\nint dano = 2 + 3 * 4;",
+    "pergunta": "Qual o valor de dano?",
+    "opcoes": [
+      "20",
+      "14",
+      "24"
+    ],
+    "resposta": 1,
+    "explicacao": "A multiplicação vem antes da soma: 3 * 4 = 12, mais 2 = 14."
+  },
+  {
+    "categoria": "logica",
+    "nivel": "facil",
+    "historia": "O guarda quer saber se o herói tem exatamente nível 10.",
+    "pergunta": "Qual operador compara se dois valores são iguais?",
+    "opcoes": [
+      "=>",
+      "==",
+      "="
+    ],
+    "resposta": 1,
+    "explicacao": "== compara; = atribui um valor a uma variável."
+  },
+  {
+    "categoria": "logica",
+    "nivel": "facil",
+    "historia": "O mapa diz:\n\nx = 5;\n\nO guarda pergunta o que o símbolo = faz aqui.",
+    "pergunta": "Para que serve o = em x = 5?",
+    "opcoes": [
+      "Somar 5 a x",
+      "Comparar x com 5",
+      "Atribuir o valor 5 a x"
+    ],
+    "resposta": 2,
+    "explicacao": "Em quase todas as linguagens, = é atribuição."
+  },
+  {
+    "categoria": "logica",
+    "nivel": "facil",
+    "historia": "O mago escreve:\n\nif (5 > 3) { print(\"Passou\"); }",
+    "pergunta": "O que acontece?",
+    "opcoes": [
+      "Dá erro",
+      "Imprime Passou",
+      "Nada é impresso"
+    ],
+    "resposta": 1,
+    "explicacao": "5 > 3 é verdadeiro, então o bloco do if é executado."
+  },
+  {
+    "categoria": "logica",
+    "nivel": "facil",
+    "historia": "O sábio fala em uma sequência finita de passos para resolver um problema.",
+    "pergunta": "Como se chama isso?",
+    "opcoes": [
+      "Compilador",
+      "Algoritmo",
+      "Variável"
+    ],
+    "resposta": 1,
+    "explicacao": "Algoritmo é uma sequência finita e ordenada de passos para resolver um problema."
+  },
+  {
+    "categoria": "logica",
+    "nivel": "facil",
+    "historia": "O ferreiro guarda um valor com nome para usar depois: ouro = 100.",
+    "pergunta": "Como se chama esse espaço nomeado na memória?",
+    "opcoes": [
+      "Função",
+      "Variável",
+      "Comentário"
+    ],
+    "resposta": 1,
+    "explicacao": "Variável é um espaço nomeado da memória que guarda um valor."
+  },
+  {
+    "categoria": "logica",
+    "nivel": "facil",
+    "historia": "O valor da gravidade no jogo nunca deve mudar.",
+    "pergunta": "Como se chama um valor que não pode ser alterado depois de definido?",
+    "opcoes": [
+      "Constante",
+      "Variável",
+      "Laço"
+    ],
+    "resposta": 0,
+    "explicacao": "Constantes (const/final) guardam valores que não mudam."
+  },
+  {
+    "categoria": "logica",
+    "nivel": "facil",
+    "historia": "O mago quer repetir um feitiço várias vezes.",
+    "pergunta": "Qual estrutura repete um bloco de código?",
+    "opcoes": [
+      "Laço (loop)",
+      "Comentário",
+      "Tipo"
+    ],
+    "resposta": 0,
+    "explicacao": "Laços como for e while repetem um bloco de código."
+  },
+  {
+    "categoria": "logica",
+    "nivel": "facil",
+    "historia": "O contador de passos usa:\n\nint i = 4;\ni++;",
+    "pergunta": "Qual o valor de i depois disso?",
+    "opcoes": [
+      "5",
+      "4",
+      "3"
+    ],
+    "resposta": 0,
+    "explicacao": "i++ soma 1 ao valor de i."
+  },
+  {
+    "categoria": "logica",
+    "nivel": "facil",
+    "historia": "O dano é dobrado:\n\nint x = 5;\nx = x * 2;",
+    "pergunta": "Qual o valor final de x?",
+    "opcoes": [
+      "10",
+      "7",
+      "25"
+    ],
+    "resposta": 0,
+    "explicacao": "x recebe 5 * 2 = 10."
+  },
+  {
+    "categoria": "logica",
+    "nivel": "facil",
+    "historia": "O guarda verifica a idade mínima:\n\nidade = 10;",
+    "pergunta": "Qual o resultado de (idade > 10)?",
+    "opcoes": [
+      "false",
+      "10",
+      "true"
+    ],
+    "resposta": 0,
+    "explicacao": "10 > 10 é false, porque 10 não é maior que 10 (seria >=)."
+  },
+  {
+    "categoria": "logica",
+    "nivel": "facil",
+    "historia": "O ferreiro escreve // aqui só uma anotação no meio do código.",
+    "pergunta": "O que é um comentário no código?",
+    "opcoes": [
+      "Texto ignorado na execução, usado para explicar o código",
+      "Um comando que imprime na tela",
+      "Um tipo de variável"
+    ],
+    "resposta": 0,
+    "explicacao": "Comentários são ignorados pelo computador e servem para explicar o código a quem o lê."
+  },
+  {
+    "categoria": "logica",
+    "nivel": "medio",
+    "historia": "Uma ponte tem 5 tábuas. O código abaixo anda por elas:\n\nfor (int i = 0; i < 5; i++) { pisar(); }",
+    "pergunta": "Quantas vezes a função pisar() é executada?",
+    "opcoes": [
+      "6 vezes",
+      "4 vezes",
+      "5 vezes"
+    ],
+    "resposta": 2,
+    "explicacao": "i vai de 0 até 4 (i < 5), ou seja, 5 repetições."
+  },
+  {
+    "categoria": "logica",
+    "nivel": "medio",
+    "historia": "O guarda confere a sua vida:\n\nvida = 50;\nif (vida > 50) { print(\"Forte\"); } else { print(\"Fraco\"); }",
+    "pergunta": "O que é impresso?",
+    "opcoes": [
+      "Nada",
+      "Fraco",
+      "Forte"
+    ],
+    "resposta": 1,
+    "explicacao": "50 > 50 é false (não é estritamente maior), então o else é executado."
+  },
+  {
+    "categoria": "logica",
+    "nivel": "medio",
+    "historia": "Sua mochila é uma lista: [espada, escudo, arco, poção]. Lembre que os índices começam em 0.",
+    "pergunta": "Qual é o índice do \"arco\"?",
+    "opcoes": [
+      "3",
+      "1",
+      "2"
+    ],
+    "resposta": 2,
+    "explicacao": "espada = 0, escudo = 1, arco = 2, poção = 3."
+  },
+  {
+    "categoria": "logica",
+    "nivel": "medio",
+    "historia": "A tocha apaga a cada passo:\n\nint c = 0;\nwhile (c < 3) { c++; }",
+    "pergunta": "Qual o valor de c no final?",
+    "opcoes": [
+      "4",
+      "3",
+      "2"
+    ],
+    "resposta": 1,
+    "explicacao": "O laço roda enquanto c < 3. Quando c chega a 3, a condição falha e o laço para."
+  },
+  {
+    "categoria": "logica",
+    "nivel": "medio",
+    "historia": "O alquimista calcula 4! com um laço:\n\nint f = 1;\nfor (int i = 1; i <= 4; i++) { f *= i; }",
+    "pergunta": "Qual o valor final de f?",
+    "opcoes": [
+      "24",
+      "10",
+      "16"
+    ],
+    "resposta": 0,
+    "explicacao": "1 × 1 × 2 × 3 × 4 = 24."
+  },
+  {
+    "categoria": "logica",
+    "nivel": "medio",
+    "historia": "O ferreiro criou uma função:\n\nint dobro(int n) { return n * 2; }",
+    "pergunta": "Qual o resultado de dobro(7)?",
+    "opcoes": [
+      "49",
+      "9",
+      "14"
+    ],
+    "resposta": 2,
+    "explicacao": "A função devolve n * 2, ou seja, 7 * 2 = 14."
+  },
+  {
+    "categoria": "logica",
+    "nivel": "medio",
+    "historia": "O guarda separa heróis de número par e ímpar.",
+    "pergunta": "Qual expressão testa se n é par?",
+    "opcoes": [
+      "n % 2 == 0",
+      "n % 2 == 1",
+      "n / 2 == 0"
+    ],
+    "resposta": 0,
+    "explicacao": "Um número é par quando o resto da divisão por 2 é 0."
+  },
+  {
+    "categoria": "logica",
+    "nivel": "medio",
+    "historia": "O juiz dá notas:\n\nnota = 7;\nif (nota >= 9) print(\"A\");\nelse if (nota >= 7) print(\"B\");\nelse print(\"C\");",
+    "pergunta": "O que é impresso?",
+    "opcoes": [
+      "B",
+      "C",
+      "A"
+    ],
+    "resposta": 0,
+    "explicacao": "nota >= 9 é false; nota >= 7 é true, então imprime B e ignora o resto."
+  },
+  {
+    "categoria": "logica",
+    "nivel": "medio",
+    "historia": "O bibliotecário guarda 4 itens em uma lista.",
+    "pergunta": "Qual é o último índice de uma lista com 4 elementos?",
+    "opcoes": [
+      "4",
+      "3",
+      "5"
+    ],
+    "resposta": 1,
+    "explicacao": "Com índices começando em 0, uma lista de 4 elementos vai de 0 a 3."
+  },
+  {
+    "categoria": "logica",
+    "nivel": "medio",
+    "historia": "O guarda interrompe a ronda:\n\nfor (int i = 0; i < 10; i++) {\n  if (i == 3) break;\n  print(i);\n}",
+    "pergunta": "Quantos números são impressos?",
+    "opcoes": [
+      "2",
+      "4",
+      "3"
+    ],
+    "resposta": 2,
+    "explicacao": "Imprime 0, 1 e 2. Quando i vale 3, o break encerra o laço."
+  },
+  {
+    "categoria": "logica",
+    "nivel": "medio",
+    "historia": "O tesoureiro pula uma moeda:\n\nint soma = 0;\nfor (int i = 1; i <= 5; i++) {\n  if (i == 3) continue;\n  soma += i;\n}",
+    "pergunta": "Qual o valor final de soma?",
+    "opcoes": [
+      "12",
+      "10",
+      "15"
+    ],
+    "resposta": 0,
+    "explicacao": "continue pula só essa volta: 1 + 2 + 4 + 5 = 12."
+  },
+  {
+    "categoria": "logica",
+    "nivel": "medio",
+    "historia": "Cada moeda vale o dobro:\n\nint soma = 0;\nfor (int i = 1; i <= 3; i++) { soma += i * 2; }",
+    "pergunta": "Qual o valor final de soma?",
+    "opcoes": [
+      "6",
+      "12",
+      "8"
+    ],
+    "resposta": 1,
+    "explicacao": "2 + 4 + 6 = 12."
+  },
+  {
+    "categoria": "logica",
+    "nivel": "medio",
+    "historia": "Uma variável criada dentro de uma função não é vista fora dela.",
+    "pergunta": "Como se chama esse conceito?",
+    "opcoes": [
+      "Escopo",
+      "Compilação",
+      "Herança"
+    ],
+    "resposta": 0,
+    "explicacao": "Escopo define onde uma variável existe e pode ser usada."
+  },
+  {
+    "categoria": "logica",
+    "nivel": "medio",
+    "historia": "O escriba junta dois textos:\n\nprint(\"5\" + \"3\");",
+    "pergunta": "O que é impresso (com textos, não números)?",
+    "opcoes": [
+      "8",
+      "Erro",
+      "53"
+    ],
+    "resposta": 2,
+    "explicacao": "Com Strings, o + concatena (junta) os textos: \"5\" e \"3\" viram \"53\"."
+  },
+  {
+    "categoria": "logica",
+    "nivel": "medio",
+    "historia": "O mago testa:\n\n(3 > 2) && (2 > 5)",
+    "pergunta": "Qual o resultado?",
+    "opcoes": [
+      "erro",
+      "false",
+      "true"
+    ],
+    "resposta": 1,
+    "explicacao": "3 > 2 é true, mas 2 > 5 é false. true && false = false."
+  },
+  {
+    "categoria": "logica",
+    "nivel": "medio",
+    "historia": "O guarda quer o resto de uma divisão:\n\nint r = 17 % 5;",
+    "pergunta": "Qual o valor de r?",
+    "opcoes": [
+      "2",
+      "12",
+      "3"
+    ],
+    "resposta": 0,
+    "explicacao": "17 dividido por 5 dá 3 e sobra 2."
+  },
+  {
+    "categoria": "logica",
+    "nivel": "medio",
+    "historia": "O vendedor divide 17 moedas entre 5 pessoas, só com números inteiros.",
+    "pergunta": "Quanto cada pessoa recebe (divisão inteira)?",
+    "opcoes": [
+      "2",
+      "3",
+      "4"
+    ],
+    "resposta": 1,
+    "explicacao": "17 ÷ 5 = 3 (resto 2). Na divisão inteira o resto é descartado."
+  },
+  {
+    "categoria": "logica",
+    "nivel": "medio",
+    "historia": "O mago precisa escolher um feitiço conforme o valor de uma variável, entre vários casos fixos.",
+    "pergunta": "Qual estrutura é indicada?",
+    "opcoes": [
+      "while",
+      "switch / case",
+      "return"
+    ],
+    "resposta": 1,
+    "explicacao": "switch/case escolhe um entre vários caminhos conforme o valor."
+  },
+  {
+    "categoria": "logica",
+    "nivel": "medio",
+    "historia": "O treinador repete um exercício pelo menos uma vez, mesmo que a condição seja falsa:\n\ndo { treinar(); } while (cansado);",
+    "pergunta": "Quantas vezes treinar() roda no mínimo?",
+    "opcoes": [
+      "Uma",
+      "Zero",
+      "Duas"
+    ],
+    "resposta": 0,
+    "explicacao": "O do-while testa a condição só depois do bloco, então roda ao menos uma vez."
+  },
+  {
+    "categoria": "logica",
+    "nivel": "medio",
+    "historia": "O contador conta de 0 a 2:\n\nfor (int i = 0; i < 3; i++) { print(i); }",
+    "pergunta": "Qual o último valor impresso?",
+    "opcoes": [
+      "1",
+      "2",
+      "3"
+    ],
+    "resposta": 1,
+    "explicacao": "Imprime 0, 1 e 2. Com i = 3 a condição falha e o laço termina."
+  },
+  {
+    "categoria": "logica",
+    "nivel": "dificil",
+    "historia": "A armadilha final repete até o contador zerar:\n\nint x = 10;\nwhile (x > 0) { x -= 3; }",
+    "pergunta": "Qual o valor final de x?",
+    "opcoes": [
+      "-2",
+      "0",
+      "1"
+    ],
+    "resposta": 0,
+    "explicacao": "x passa por 10 → 7 → 4 → 1 → -2. Quando x vira -2, a condição x > 0 falha e o laço para."
+  },
+  {
+    "categoria": "logica",
+    "nivel": "dificil",
+    "historia": "O tesoureiro soma moedas de 1 a 4:\n\nint soma = 0;\nfor (int i = 1; i <= 4; i++) { soma += i; }",
+    "pergunta": "Qual o valor de soma no final?",
+    "opcoes": [
+      "10",
+      "15",
+      "6"
+    ],
+    "resposta": 0,
+    "explicacao": "1 + 2 + 3 + 4 = 10. Como a condição é i <= 4, o 4 também entra."
+  },
+  {
+    "categoria": "logica",
+    "nivel": "dificil",
+    "historia": "O enigma final:\n\nbool a = true;\nbool b = false;\nresultado = !(a && b) || b;",
+    "pergunta": "Qual o valor de resultado?",
+    "opcoes": [
+      "true",
+      "Erro de compilação",
+      "false"
+    ],
+    "resposta": 0,
+    "explicacao": "a && b = false; !false = true; true || false = true."
+  },
+  {
+    "categoria": "logica",
+    "nivel": "dificil",
+    "historia": "O oráculo mostra a sequência: 1, 1, 2, 3, 5, ...",
+    "pergunta": "Qual é o próximo número (Fibonacci)?",
+    "opcoes": [
+      "8",
+      "9",
+      "7"
+    ],
+    "resposta": 0,
+    "explicacao": "Cada termo é a soma dos dois anteriores: 3 + 5 = 8."
+  },
+  {
+    "categoria": "logica",
+    "nivel": "dificil",
+    "historia": "O alquimista usa recursão:\n\nint fat(int n) { return n <= 1 ? 1 : n * fat(n - 1); }",
+    "pergunta": "Qual o resultado de fat(5)?",
+    "opcoes": [
+      "120",
+      "15",
+      "25"
+    ],
+    "resposta": 0,
+    "explicacao": "5 × 4 × 3 × 2 × 1 = 120."
+  },
+  {
+    "categoria": "logica",
+    "nivel": "dificil",
+    "historia": "Uma função se chama a si mesma sem nunca parar:\n\nvoid f() { f(); }",
+    "pergunta": "O que acontece ao executar f()?",
+    "opcoes": [
+      "Estouro de pilha (stack overflow)",
+      "Termina normalmente",
+      "Retorna 0"
+    ],
+    "resposta": 0,
+    "explicacao": "Sem caso base, as chamadas se acumulam na pilha até estourar a memória."
+  },
+  {
+    "categoria": "logica",
+    "nivel": "dificil",
+    "historia": "O guarda procura um nome em uma lista de n heróis, olhando um por um.",
+    "pergunta": "Qual a complexidade dessa busca linear no pior caso?",
+    "opcoes": [
+      "O(1)",
+      "O(log n)",
+      "O(n)"
+    ],
+    "resposta": 2,
+    "explicacao": "No pior caso é preciso olhar todos os n elementos: O(n)."
+  },
+  {
+    "categoria": "logica",
+    "nivel": "dificil",
+    "historia": "O bibliotecário procura um livro em uma estante ordenada, sempre abrindo no meio e descartando metade.",
+    "pergunta": "Qual a complexidade da busca binária?",
+    "opcoes": [
+      "O(n²)",
+      "O(log n)",
+      "O(n)"
+    ],
+    "resposta": 1,
+    "explicacao": "A cada passo o problema cai pela metade, resultando em O(log n)."
+  },
+  {
+    "categoria": "logica",
+    "nivel": "dificil",
+    "historia": "A masmorra tem grades em dois níveis:\n\nint c = 0;\nfor (int i = 0; i < 3; i++) {\n  for (int j = 0; j < 4; j++) { c++; }\n}",
+    "pergunta": "Qual o valor final de c?",
+    "opcoes": [
+      "3",
+      "7",
+      "12"
+    ],
+    "resposta": 2,
+    "explicacao": "O laço interno roda 4 vezes para cada uma das 3 voltas do externo: 3 × 4 = 12."
+  },
+  {
+    "categoria": "logica",
+    "nivel": "dificil",
+    "historia": "A escada tem degraus crescentes:\n\nint c = 0;\nfor (int i = 1; i <= 3; i++) {\n  for (int j = 1; j <= i; j++) { c++; }\n}",
+    "pergunta": "Qual o valor final de c?",
+    "opcoes": [
+      "3",
+      "6",
+      "9"
+    ],
+    "resposta": 1,
+    "explicacao": "i=1 roda 1 vez, i=2 roda 2 vezes, i=3 roda 3 vezes: 1 + 2 + 3 = 6."
+  },
+  {
+    "categoria": "logica",
+    "nivel": "dificil",
+    "historia": "O mago troca dois valores sem variável extra:\n\nint a = 5, b = 3;\na = a + b;\nb = a - b;\na = a - b;",
+    "pergunta": "Quais os valores finais de a e b?",
+    "opcoes": [
+      "a = 3, b = 5",
+      "a = 5, b = 3",
+      "a = 8, b = 3"
+    ],
+    "resposta": 0,
+    "explicacao": "a vira 8; b = 8 - 3 = 5; a = 8 - 5 = 3. Os valores foram trocados."
+  },
+  {
+    "categoria": "logica",
+    "nivel": "dificil",
+    "historia": "O guarda testa antes de dividir:\n\nif (x != 0 && 10 / x > 2) { ... }\n\ncom x = 0.",
+    "pergunta": "O que acontece?",
+    "opcoes": [
+      "Divisão por zero e erro",
+      "A condição é true",
+      "A condição é false, sem erro"
+    ],
+    "resposta": 2,
+    "explicacao": "Com && há curto-circuito: se o primeiro lado é false, o segundo nem é avaliado."
+  },
+  {
+    "categoria": "logica",
+    "nivel": "dificil",
+    "historia": "O mago ordena [3, 1, 2] com bubble sort e faz UMA passada comparando pares vizinhos.",
+    "pergunta": "Como fica a lista depois da primeira passada?",
+    "opcoes": [
+      "[1, 2, 3]",
+      "[3, 1, 2]",
+      "[1, 3, 2]"
+    ],
+    "resposta": 0,
+    "explicacao": "Compara 3 e 1 (troca) → [1, 3, 2]; compara 3 e 2 (troca) → [1, 2, 3]."
+  },
+  {
+    "categoria": "logica",
+    "nivel": "dificil",
+    "historia": "Uma pilha (stack) recebe push(1), push(2), push(3) e depois um pop().",
+    "pergunta": "Qual valor sai no pop()?",
+    "opcoes": [
+      "2",
+      "1",
+      "3"
+    ],
+    "resposta": 2,
+    "explicacao": "Pilha é LIFO (último a entrar, primeiro a sair): sai o 3."
+  },
+  {
+    "categoria": "logica",
+    "nivel": "dificil",
+    "historia": "Uma fila (queue) recebe enqueue(1), enqueue(2), enqueue(3) e depois um dequeue().",
+    "pergunta": "Qual valor sai no dequeue()?",
+    "opcoes": [
+      "3",
+      "1",
+      "2"
+    ],
+    "resposta": 1,
+    "explicacao": "Fila é FIFO (primeiro a entrar, primeiro a sair): sai o 1."
+  },
+  {
+    "categoria": "logica",
+    "nivel": "dificil",
+    "historia": "O alquimista escreve o número 5 em binário.",
+    "pergunta": "Qual a representação correta?",
+    "opcoes": [
+      "111",
+      "101",
+      "110"
+    ],
+    "resposta": 1,
+    "explicacao": "5 = 4 + 1 = 1·2² + 0·2¹ + 1·2⁰ = 101."
+  },
+  {
+    "categoria": "logica",
+    "nivel": "dificil",
+    "historia": "O sábio lembra a Lei de De Morgan.",
+    "pergunta": "Qual expressão é equivalente a !(A || B)?",
+    "opcoes": [
+      "!A || !B",
+      "!A && !B",
+      "A && B"
+    ],
+    "resposta": 1,
+    "explicacao": "De Morgan: !(A || B) é igual a !A && !B."
+  },
+  {
+    "categoria": "logica",
+    "nivel": "dificil",
+    "historia": "O vigia calcula:\n\nint r = (7 * 3) % 5;",
+    "pergunta": "Qual o valor de r?",
+    "opcoes": [
+      "2",
+      "0",
+      "1"
+    ],
+    "resposta": 2,
+    "explicacao": "7 * 3 = 21, e 21 dividido por 5 dá 4 e sobra 1."
+  },
+  {
+    "categoria": "logica",
+    "nivel": "dificil",
+    "historia": "O guarda esqueceu de mudar o contador:\n\nint i = 0;\nwhile (i < 5) { print(i); }",
+    "pergunta": "O que acontece?",
+    "opcoes": [
+      "Imprime 0 uma vez",
+      "Laço infinito imprimindo 0",
+      "Imprime 0 a 4"
+    ],
+    "resposta": 1,
+    "explicacao": "i nunca muda, então i < 5 é sempre true: o laço nunca termina."
+  },
+  {
+    "categoria": "logica",
+    "nivel": "dificil",
+    "historia": "O mago combina 3 interruptores, cada um ligado (true) ou desligado (false).",
+    "pergunta": "Quantas combinações diferentes existem?",
+    "opcoes": [
+      "8",
+      "6",
+      "9"
+    ],
+    "resposta": 0,
+    "explicacao": "Cada interruptor tem 2 estados: 2 × 2 × 2 = 8."
+  }
+]
